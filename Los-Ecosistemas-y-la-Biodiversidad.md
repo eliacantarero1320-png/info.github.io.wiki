@@ -29,4 +29,6 @@ La biodiversidad es la variedad de seres vivos en un ecosistema. Es vital porque
 Amenazas y conservación
 
 Diversos factores humanos y naturales amenazan los ecosistemas, como la deforestación, contaminación y cambio climático. La conservación busca proteger y restaurar los ecosistemas para garantizar su salud y funcionamiento sostenible.
+
 Proyecto colaborativo
+En esta wiki, cada participante puede añadir información detallada, imágenes, ejemplos y recursos para profundizar en cada uno de estos temas, promoviendo el aprendizaje compartido y el trabajo en equipo.
